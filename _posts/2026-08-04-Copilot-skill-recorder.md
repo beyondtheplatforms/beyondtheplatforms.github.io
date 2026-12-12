@@ -20,6 +20,8 @@ Microsoft is trying to answer this question with a very interesting project: Ski
 
 The idea in one sentence You record a procedure once, and AI tries to turn it into a reusable Skill.
 
+![Skill Recorder window with recording, narration and review sessions](/assets/images/posts/copilot-skill-recorder/01.webp)
+
 We are not talking about a macro. We are not talking about traditional RPA. And most importantly, we are not talking about recording a rigid sequence of clicks.
 
 The point is different: observing an activity performed by a person and converting it into a procedure that an agent can understand, describe, adapt, and reuse.

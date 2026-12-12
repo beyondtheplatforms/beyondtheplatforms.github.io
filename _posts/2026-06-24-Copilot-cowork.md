@@ -13,6 +13,8 @@ redirect_from:
 
 What you really need to understand today about the consumption-based model
 
+![Iceberg: the $30 Copilot license above water, actual consumption costs of $45 to $172 below](/assets/images/posts/copilot-cowork-costs/01.webp)
+
 
 If you are still looking at Microsoft Copilot only as a $30-per-month license, you are officially missing the point. With Copilot Cowork, Microsoft introduces a completely new economic model: one based on actual consumption.
 
@@ -43,6 +45,8 @@ It sounds simple. In reality, it is a much more complex system than it appears.
 
 ## The 4 factors that determine cost — spoiler: it is not the prompt
 
+![You see one prompt, Copilot Cowork runs six tasks behind it](/assets/images/posts/copilot-cowork-costs/02.webp)
+
 Every interaction with Copilot Cowork is evaluated across four fundamental dimensions:
 
 1. Model used
@@ -65,8 +69,12 @@ You are not only paying for execution.
 You are paying for the AI’s “thinking”.
 👉 Complex analysis can make costs grow quickly.
 
+![The 4 cost drivers: model used, enterprise context, tools used, runtime and reasoning](/assets/images/posts/copilot-cowork-costs/03.webp)
+
 
 ## How much does it really cost? Concrete numbers
+
+![AI consumption levels: light, medium and heavy usage in credits and dollars](/assets/images/posts/copilot-cowork-costs/04.webp)
 
 Microsoft, through real-world analysis, divides usage into three levels:
 
@@ -85,6 +93,8 @@ Advanced reasoning plus multiple hidden tasks.
 👉 A single prompt can contain six hidden tasks. That is where the cost explodes.
 
 ## The number that really matters — and scares companies
+
+![Real monthly cost per user: $30 base license, $142 estimated Cowork usage, $172 real total](/assets/images/posts/copilot-cowork-costs/05.webp)
 
 Average company profile:
 
@@ -109,6 +119,8 @@ And if it is not governed:
 
 ## The new required skill: Cost Awareness
 
+![Cost Awareness is the new Prompt Engineering](/assets/images/posts/copilot-cowork-costs/06.webp)
+
 👉 With Copilot Cowork, a new competence emerges: knowing how to use AI in an economically efficient way.
 
 Knowing how to write prompts is no longer enough.
@@ -120,6 +132,8 @@ You need to know:
 - how to structure requests
 
 ## How to optimize immediately — no theory
+
+![Decision flow: when should you use Copilot Cowork](/assets/images/posts/copilot-cowork-costs/07.webp)
 
 Always check the cost
 Use the /cost function to see how much you have spent directly in chat.
@@ -155,6 +169,8 @@ costs become dynamic
 efficiency becomes competitive
 
 ## Conclusion
+
+![AI becomes an enterprise commodity, measured like cloud and energy](/assets/images/posts/copilot-cowork-costs/08.webp)
 
 If you take away only one thing, make it this:
 

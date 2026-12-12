@@ -25,6 +25,8 @@ This is where SharePoint metadata comes into play. Columns such as Country, Depa
 
 ## From Hardcoded Routing to Agent Decisions
 
+![How the agent finds the right answer: metadata filtering happens before content search](/assets/images/posts/sharepoint-metadata-filtering/01.webp)
+
 In the traditional model, content is separated by building dedicated topics, conditions, and branches: if the user is Italian, use this source; if they belong to HR, use another one; if they are talking about product X, direct them to a specific URL. It works, but each new category brings additional configuration, testing, and maintenance.
 
 With agents based on the GitHub Copilot harness, the pattern changes: the agent can interpret the request, identify the relevant metadata values, find compatible files, and search for the answer only within that scope. It is therefore not limited to finding content that contains a word: it can also use information stored in the library columns, even when it does not appear in the document text.
@@ -76,6 +78,8 @@ When the agent makes decisions using SharePoint columns, the library schema is n
 This requires shared governance among content owners, the SharePoint team, and Copilot Studio makers: schema ownership, completion rules, versioning, regression testing, and consistent transport across development, testing, and production. In addition, relevance filtering does not replace security: the agent must continue to respect user permissions and supported sensitivity labels.
 
 ## The Essential Checklist
+
+![The essential checklist for SharePoint metadata filtering in Copilot Studio](/assets/images/posts/sharepoint-metadata-filtering/02.webp)
 
 - Define which attributes make a document applicable.
 - Standardize columns, values, and Content Types.
