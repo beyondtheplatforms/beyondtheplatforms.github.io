@@ -25,7 +25,7 @@ When asked to create or publish an article (for example "create an article from 
    ```
 
    - Do **not** add `layout: post`: it is set automatically in `_config.yml`.
-   - `category`: one of Copilot Studio, AI Agents, Power Platform, Microsoft Fabric, Power BI, Automation.
+   - `category`: one of Copilot Studio, AI Agents, Copilot, Power Platform, Microsoft Fabric, Power BI, Automation, AI.
      Reuse existing categories and tags before inventing new ones (look at the other files in `_posts/`).
    - `excerpt`: plain text, no Markdown, max ~200 characters.
 3. Images go in `assets/images/posts/short-title/`. The cover is `cover.webp` (or .jpg).
@@ -35,9 +35,24 @@ When asked to create or publish an article (for example "create an article from 
    Articles over 800 words with at least three `##` sections get a table of contents automatically.
 5. Keep the author's text. Fix only typos and formatting unless asked to rewrite.
 
+## YouTube videos
+
+Never embed YouTube iframes or load thumbnails from img.youtube.com (it sends visitors' data to Google).
+Use the link card instead (VS Code snippet `btp-yt`):
+
+```html
+<p><a class="yt-card" href="https://www.youtube.com/watch?v=VIDEO_ID" target="_blank" rel="noopener"><span class="yt-card__play" aria-hidden="true"></span><span class="yt-card__text"><strong>Watch the video on YouTube</strong><span>youtube.com</span></span></a></p>
+```
+
+## Old WordPress articles
+
+`_posts/archive/` holds the articles imported from the old WordPress site. Each one has a `permalink`
+equal to its old WordPress address, so existing links keep working: never change or remove it.
+
 ## Other conventions
 
 - Social links live in `_data/social.yml`; the newsletter URL in `_config.yml`.
 - Style is in `assets/css/style.css` (colours are CSS variables at the top, dark and light theme).
 - The portfolio at `/portfolio/` is a separate, pre-built React page (`portfolio/index.html`). Do not edit it by hand.
 - Do not add Jekyll plugins outside the GitHub Pages allow-list.
+- Fonts are self-hosted in `assets/fonts/` (`assets/css/fonts.css`). Do not add Google Fonts or other external scripts, fonts or trackers: the site is cookie-free and its privacy page says so.

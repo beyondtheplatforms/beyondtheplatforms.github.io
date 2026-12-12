@@ -7,6 +7,8 @@ tags: ["AI Agents", "Copilot Studio", "Memory"]
 excerpt: "LLMs are stateless by nature. Yet our agents in Copilot Studio remember."
 image: "/assets/images/agent-memory-cover.webp"
 image_alt: "Agent Memory in Copilot Studio"
+redirect_from:
+  - /2026/10/09/agent-memory-copilot-studio/
 ---
 
 LLMs are stateless by nature. Yet our agents in Copilot Studio remember.

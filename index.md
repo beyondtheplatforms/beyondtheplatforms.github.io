@@ -2,6 +2,10 @@
 layout: default
 title: Home
 description: "Beyond The Platforms: AI, Copilot Studio, Microsoft Fabric and Power Platform insights."
+redirect_from:
+  - /live-session/
+  - /past-events/
+  - /home/
 ---
 {%- assign latest = site.posts.first -%}
 <section class="hero">
@@ -50,11 +54,8 @@ description: "Beyond The Platforms: AI, Copilot Studio, Microsoft Fabric and Pow
         <h2>What I write <em>about.</em></h2>
       </div>
     </div>
-    {%- assign all_tags = "" | split: "" -%}
-    {%- for post in site.posts -%}{%- assign all_tags = all_tags | concat: post.tags -%}{%- endfor -%}
-    {%- assign all_tags = all_tags | uniq | sort_natural -%}
     <div class="chips chips--topics" data-reveal>
-      {% for tag in all_tags %}<a class="chip" href="{{ '/blog/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag }}</a>{% endfor %}
+      {% for tag in site.data.topics %}<a class="chip" href="{{ '/blog/' | relative_url }}?tag={{ tag | url_encode }}">{{ tag }}</a>{% endfor %}
     </div>
   </div>
 </section>

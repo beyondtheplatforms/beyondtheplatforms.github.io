@@ -7,6 +7,8 @@ tags: ["AI Agents", "Copilot Studio", "Microsoft 365 Copilot", "Cowork", "Costs"
 excerpt: "Microsoft's new consumption-based model turns Copilot from a flat license into a variable cost. Here is what actually drives the bill."
 image: "/assets/images/copilot-cowork.webp"
 image_alt: "Copilot Cowork and its consumption-based cost model"
+redirect_from:
+  - /2026/06/24/copilot-cowork-changes-the-rules-of-the-game-and-the-costs/
 ---
 
 What you really need to understand today about the consumption-based model

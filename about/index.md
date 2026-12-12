@@ -2,6 +2,9 @@
 layout: default
 title: "About"
 description: "Paolo Asnaghi: Power Platform developer, speaker and rock singer based in Milan."
+redirect_from:
+  - /about-me/
+  - /author/pasnaghipbi/
 ---
 <section class="about-hero">
   <div class="wrap about">

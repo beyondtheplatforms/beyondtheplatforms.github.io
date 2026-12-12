@@ -28,6 +28,7 @@ A commented template lives in [`_drafts/article-template.md`](_drafts/article-te
 | What | Where |
 |---|---|
 | Articles | `_posts/` |
+| Articles imported from the old WordPress site (keep their `permalink`) | `_posts/archive/` |
 | Drafts (not published) | `_drafts/` |
 | Pages | `index.md`, `blog/`, `about/`, `newsletter/` |
 | Social links | `_data/social.yml` |
@@ -36,6 +37,9 @@ A commented template lives in [`_drafts/article-template.md`](_drafts/article-te
 | Header, footer, article cards | `_includes/` |
 | Page and article layouts | `_layouts/` |
 | Logo and favicon | `assets/images/brand/` |
+| Fonts (self-hosted) | `assets/fonts/`, `assets/css/fonts.css` |
+| Blog and home topics | `_data/topics.yml` |
+| Privacy policy | `privacy/index.md` |
 | Portfolio (pre-built React page) | `portfolio/index.html` |
 
 ## Features
@@ -44,5 +48,7 @@ A commented template lives in [`_drafts/article-template.md`](_drafts/article-te
 - Full-text search and tag filters on the blog (`/blog/?tag=Copilot%20Studio` works as a link)
 - Table of contents, reading progress and reading time on articles
 - Social previews (`jekyll-seo-tag`), RSS feed at `/feed.xml` and a sitemap
+- Old WordPress addresses keep working (same permalinks, plus `jekyll-redirect-from` for pages, categories and tags)
+- No cookies, no analytics, no external fonts or scripts
 
 © Paolo Asnaghi. Articles and images may not be reused without permission.

@@ -373,3 +373,15 @@ h2 { font-size: clamp(32px, 4.4vw, 56px); font-weight: 700; }
 .intro__star { position: absolute; left: 39.4%; top: 5.2%; width: 22%; aspect-ratio: 1; border-radius: 50%; opacity: 0; pointer-events: none; transform: translate(-50%, -50%) scale(0); mix-blend-mode: screen; background: radial-gradient(circle, rgba(196, 181, 253, .95) 0, rgba(139, 92, 246, .55) 18%, rgba(139, 92, 246, .12) 45%, transparent 70%); }
 :root[data-theme="light"] .intro__star { mix-blend-mode: multiply; background: radial-gradient(circle, rgba(124, 58, 237, .7) 0, rgba(124, 58, 237, .3) 18%, rgba(124, 58, 237, .08) 45%, transparent 70%); }
 .intro__skip { position: absolute; top: 28px; left: 50%; transform: translateX(-50%); font-family: var(--mono); font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); opacity: .7; transition: opacity .3s; }
+
+/* ---------- YouTube link card (no request to YouTube until clicked) ---------- */
+.yt-card { display: flex !important; align-items: center; gap: 16px; padding: 16px 20px; border-radius: 16px; border: 1px solid var(--line2); background: linear-gradient(120deg, var(--surface), var(--bg2)); text-decoration: none !important; color: var(--text) !important; transition: border-color .2s, transform .2s; }
+.yt-card:hover { border-color: var(--violet); transform: translateY(-2px); }
+.yt-card__play { flex: none; width: 48px; height: 48px; border-radius: 50%; background: linear-gradient(135deg, #a78bfa, #7c3aed); position: relative; }
+.yt-card__play::after { content: ""; position: absolute; left: 19px; top: 15px; border-left: 14px solid #fff; border-top: 9px solid transparent; border-bottom: 9px solid transparent; }
+.yt-card__text { display: flex; flex-direction: column; line-height: 1.35; }
+.yt-card__text strong { font-size: 16.5px; }
+.yt-card__text span { font-size: 13.5px; color: var(--muted); }
+.post-content video { width: 100%; border-radius: 16px; border: 1px solid var(--line); display: block; }
+.more { display: flex; justify-content: center; margin-top: 34px; }
+.foot__bottom a { text-decoration: underline; text-decoration-color: var(--line2); text-underline-offset: 3px; }

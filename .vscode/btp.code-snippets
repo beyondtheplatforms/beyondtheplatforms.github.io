@@ -21,14 +21,16 @@
     "scope": "markdown",
     "prefix": "btp-img",
     "description": "Image inside an article",
-    "body": ["![${1:Describe the image}](/assets/images/posts/${2:short-title}/${3:image}.webp)"]
+    "body": [
+      "![${1:Describe the image}](/assets/images/posts/${2:short-title}/${3:image}.webp)"
+    ]
   },
   "BTP YouTube video": {
     "scope": "markdown",
     "prefix": "btp-yt",
-    "description": "Clickable YouTube thumbnail",
+    "description": "Link card to a YouTube video (loads nothing from YouTube until clicked)",
     "body": [
-      "<a href=\"https://www.youtube.com/watch?v=${1:VIDEO_ID}\" target=\"_blank\" rel=\"noopener\"><img class=\"youtube-thumb\" src=\"https://img.youtube.com/vi/${1:VIDEO_ID}/maxresdefault.jpg\" alt=\"${2:Video title}\" loading=\"lazy\"></a>"
+      "<p><a class=\"yt-card\" href=\"https://www.youtube.com/watch?v=${1:VIDEO_ID}\" target=\"_blank\" rel=\"noopener\"><span class=\"yt-card__play\" aria-hidden=\"true\"></span><span class=\"yt-card__text\"><strong>${2:Watch the video on YouTube}</strong><span>youtube.com</span></span></a></p>"
     ]
   }
 }
