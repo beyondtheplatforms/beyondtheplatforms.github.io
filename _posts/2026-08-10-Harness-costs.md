@@ -25,6 +25,8 @@ This approach works well when the process is clear, repeatable, and highly contr
 
 ## The limitation of older agents
 
+![Paradigm shift from the old chatbot model to the new agentic model](/assets/images/posts/harness-copilot-studio/01.webp)
+
 Imagine a request like this: “Analyze all invoices received this month, compare them with purchase orders, identify any anomalies, and generate a report.”
 
 Here, we are not asking for an answer. We are asking the agent to carry out a process: find documents, read data, compare sources, choose the right tools, handle possible errors, and produce a final output.
@@ -32,6 +34,8 @@ Here, we are not asking for an answer. We are asking the agent to carry out a pr
 Older models were mainly designed to follow procedures. The new model is designed to achieve objectives.
 
 ## What a Harness really is
+
+![The Harness as the operational brain connecting model, data, tools, memory, skills, agents and governance](/assets/images/posts/harness-copilot-studio/02.webp)
 
 The simplest way to understand it is this: a Harness is the system that enables the agent to reason, plan, choose the right tools, use the available information, and adapt during execution.
 
@@ -48,6 +52,8 @@ In the new approach, we can tell the agent what we want to achieve. The Harness 
 This is the real difference: we move from a step-based model to an objective-based model.
 
 ## The three Copilot Studio Harnesses
+
+![The three Copilot Studio Harnesses: Copilot Chat, Standard and GitHub Copilot](/assets/images/posts/harness-copilot-studio/03.webp)
 
 Microsoft currently distinguishes three main Harness families: Copilot Chat Harness, Standard Harness, and GitHub Copilot Harness.
 
