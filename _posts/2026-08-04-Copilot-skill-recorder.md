@@ -7,6 +7,8 @@ tags: ["MCP", "AI Agents", "Copilot Studio", "Skills"]
 excerpt: "I taught a procedure to an AI Agent simply by recording my screen."
 image: "/assets/images/copilot-skill-recorder.webp"
 image_alt: "Copilot Skill Recorder turning a screen recording into a reusable Skill"
+redirect_from:
+  - /2026/08/04/copilot-skill-recorder/
 ---
 
 I taught a procedure to an AI Agent simply by recording my screen

@@ -7,6 +7,8 @@ tags: ["AI Agents", "Copilot Studio", "SharePoint", "Metadata", "Harness"]
 excerpt: "If your Copilot Studio agent responds using the wrong document, the problem may not be the model. It may be the way you organized knowledge in SharePoint."
 image: "/assets/images/sharepoint-metadata-filtering-cover.jpg"
 image_alt: "SharePoint library metadata helping a Copilot Studio agent find the right document"
+redirect_from:
+  - /2026/09/15/sharepoint-metadata-filtering-in-copilot-studio-how-to-help-the-agent-find-the-right-document/
 ---
 
 If your Copilot Studio agent responds using the wrong document, the problem may not be the model. It may be the way you organized knowledge in SharePoint.

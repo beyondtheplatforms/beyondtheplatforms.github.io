@@ -8,4 +8,10 @@ layout: default
     {% if page.subtitle %}<p class="lead lead--big">{{ page.subtitle }}</p>{% endif %}
   </div>
 </section>
+{% if page.prose %}
+<section class="section section--tight">
+  <div class="wrap wrap--post"><div class="post-content">{{ content }}</div></div>
+</section>
+{% else %}
 {{ content }}
+{% endif %}

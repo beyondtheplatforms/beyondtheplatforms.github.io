@@ -7,6 +7,8 @@ tags: ["AI Agents", "Copilot Studio", "Harness", "Skills"]
 excerpt: "Why the new GitHub Copilot Harness is not just another feature, but a paradigm shift in how we design enterprise AI agents."
 image: "/assets/images/harness-costs-cover.webp"
 image_alt: "Harness: the biggest Copilot Studio shift in recent years"
+redirect_from:
+  - /2026/08/10/harness-the-biggest-copilot-studio-shift-in-recent-years/
 ---
 
 Why the new GitHub Copilot Harness is not just another feature, but a paradigm shift in how we design enterprise AI agents.

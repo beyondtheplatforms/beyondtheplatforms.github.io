@@ -239,18 +239,25 @@
 	}));
 	let activeTag = "";
 
+	const PAGE = 24;
+	let limit = PAGE;
+	const moreBox = document.querySelector(".more");
+	const moreBtn = document.querySelector("[data-more]");
+	if (moreBtn) moreBtn.addEventListener("click", () => { limit += PAGE; render(); });
+
 	function render() {
 		const terms = normalize(input.value).split(/\s+/).filter(Boolean);
 		const tag = normalize(activeTag);
+		const filtering = terms.length > 0 || !!tag;
 		let count = 0;
 		for (const a of articles) {
 			const ok = terms.every((t) => a.text.includes(t)) && (!tag || a.tags.includes(tag));
-			a.element.hidden = !ok;
-			if (ok) {
-				count++;
-				a.element.classList.add("is-in");
-			}
+			if (ok) count++;
+			const show = ok && (filtering || count <= limit);
+			a.element.hidden = !show;
+			if (show) a.element.classList.add("is-in");
 		}
+		if (moreBox) moreBox.hidden = filtering || count <= limit;
 		status.textContent = `${count} ${count === 1 ? "article" : "articles"}`;
 		empty.hidden = count !== 0;
 		if (tagBar) {
