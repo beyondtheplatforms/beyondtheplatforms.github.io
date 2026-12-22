@@ -320,7 +320,7 @@ main { position: relative; z-index: 1; }
 .contact { position: relative; margin: 120px clamp(20px, 5vw, 64px) 0; padding: clamp(60px, 9vw, 120px) clamp(24px, 6vw, 80px); border-radius: 32px; border: 1px solid var(--line2); overflow: hidden; text-align: center; display: flex; flex-direction: column; align-items: center;
   background: linear-gradient(160deg, var(--contact-a), var(--contact-b) 70%); }
 .contact__glow { position: absolute; width: 700px; height: 700px; left: 50%; top: -360px; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(circle, rgba(139,92,246,.45), transparent 65%); pointer-events: none; }
-.contact > * { position: relative; }
+.contact > *:not(.contact__glow) { position: relative; }
 .contact .section__lead { margin: 0 auto 36px; }
 
 .socials { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
