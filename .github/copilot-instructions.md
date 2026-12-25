@@ -53,7 +53,6 @@ equal to its old WordPress address, so existing links keep working: never change
 
 - Social links live in `_data/social.yml`.
 - Style is in `assets/css/style.css` (colours are CSS variables at the top, dark and light theme).
-- The portfolio at `/portfolio/` is a separate, pre-built React page, encrypted with a password (StatiCrypt).
-  `portfolio/index.html` contains only the encrypted version: never edit it by hand and never commit the unencrypted page.
+- The portfolio at `/portfolio/` is a separate, pre-built React page (`portfolio/index.html`). Do not edit it by hand.
 - Do not add Jekyll plugins outside the GitHub Pages allow-list.
 - Fonts are self-hosted in `assets/fonts/` (`assets/css/fonts.css`). Do not add Google Fonts or other external scripts, fonts or trackers: the site is cookie-free and its privacy page says so.
