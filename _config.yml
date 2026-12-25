@@ -6,7 +6,6 @@ baseurl: ""
 lang: "en-US"
 locale: "en_US"
 timezone: "Europe/Rome"
-newsletter_url: "https://paoloasnaghi.substack.com"
 
 author:
   name: "Paolo Asnaghi"

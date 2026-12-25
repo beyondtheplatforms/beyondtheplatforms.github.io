@@ -5,7 +5,6 @@ AI agents, Copilot Studio, Microsoft Fabric and the Power Platform, from real pr
 
 - **Blog** – articles and guides, in English: [/blog/](https://beyondtheplatforms.github.io/blog/)
 - **Portfolio** – eleven projects, from brief to adoption: [/portfolio/](https://beyondtheplatforms.github.io/portfolio/)
-- **Newsletter** – [Substack](https://paoloasnaghi.substack.com)
 
 Built with [Jekyll](https://jekyllrb.com) and published with GitHub Pages. No build step and no dependencies beyond the GitHub Pages defaults.
 
@@ -30,9 +29,9 @@ A commented template lives in [`_drafts/article-template.md`](_drafts/article-te
 | Articles | `_posts/` |
 | Articles imported from the old WordPress site (keep their `permalink`) | `_posts/archive/` |
 | Drafts (not published) | `_drafts/` |
-| Pages | `index.md`, `blog/`, `about/`, `newsletter/` |
+| Pages | `index.md`, `blog/`, `about/`, `privacy/` |
 | Social links | `_data/social.yml` |
-| Site title, description, newsletter URL | `_config.yml` |
+| Site title and description | `_config.yml` |
 | Styles and colours (dark and light theme) | `assets/css/style.css` |
 | Header, footer, article cards | `_includes/` |
 | Page and article layouts | `_layouts/` |
