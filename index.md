@@ -6,6 +6,7 @@ redirect_from:
   - /live-session/
   - /past-events/
   - /home/
+  - /newsletter/
 ---
 {%- assign latest = site.posts.first -%}
 <section class="hero">
@@ -73,6 +74,3 @@ redirect_from:
   </div>
 </section>
 
-<section class="section">
-  <div class="wrap">{% include newsletter-form.html %}</div>
-</section>

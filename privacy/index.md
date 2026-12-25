@@ -15,7 +15,7 @@ You can contact me through [LinkedIn](https://www.linkedin.com/in/paoloasnaghi/)
 
 ## What this site collects
 
-Nothing, on purpose. There are no contact forms, no comments, no analytics, no advertising and no tracking pixels.
+Nothing, on purpose. There are no newsletter sign-ups, no contact forms, no comments, no analytics, no advertising and no tracking pixels.
 The site sets **no cookies**.
 
 ## Hosting
@@ -45,8 +45,6 @@ services while you read.
 
 Links to YouTube, LinkedIn, Substack, Instagram, GitHub and other sites take you to services with their own privacy
 policies. Video links open YouTube only when you click them; no YouTube player is embedded in these pages.
-The newsletter is managed by [Substack](https://substack.com/privacy): if you subscribe, Substack processes your
-email address under its own policy.
 
 ## Your rights
 

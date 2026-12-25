@@ -51,7 +51,7 @@ equal to its old WordPress address, so existing links keep working: never change
 
 ## Other conventions
 
-- Social links live in `_data/social.yml`; the newsletter URL in `_config.yml`.
+- Social links live in `_data/social.yml`.
 - Style is in `assets/css/style.css` (colours are CSS variables at the top, dark and light theme).
 - The portfolio at `/portfolio/` is a separate, pre-built React page (`portfolio/index.html`). Do not edit it by hand.
 - Do not add Jekyll plugins outside the GitHub Pages allow-list.
