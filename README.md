@@ -1,10 +1,10 @@
 # Beyond The Platforms
 
-Source of [beyondtheplatforms.github.io](https://beyondtheplatforms.github.io), the blog and portfolio of **Paolo Asnaghi**:
+Source of [beyondtheplatforms.com](https://beyondtheplatforms.com), the blog and portfolio of **Paolo Asnaghi**:
 AI agents, Copilot Studio, Microsoft Fabric and the Power Platform, from real projects.
 
 - **Blog** – articles and guides, in English: [/blog/](https://beyondtheplatforms.github.io/blog/)
-- **Portfolio** – eleven projects, from brief to adoption: [/portfolio/](https://beyondtheplatforms.github.io/portfolio/)
+- **Portfolio** – eleven projects, from brief to adoption: [/portfolio/](https://beyondtheplatforms.com/portfolio/) (password protected)
 
 Built with [Jekyll](https://jekyllrb.com) and published with GitHub Pages. No build step and no dependencies beyond the GitHub Pages defaults.
 
@@ -39,7 +39,7 @@ A commented template lives in [`_drafts/article-template.md`](_drafts/article-te
 | Fonts (self-hosted) | `assets/fonts/`, `assets/css/fonts.css` |
 | Blog and home topics | `_data/topics.yml` |
 | Privacy policy | `privacy/index.md` |
-| Portfolio (pre-built React page) | `portfolio/index.html` |
+| Portfolio (pre-built React page, encrypted with StatiCrypt) | `portfolio/index.html` |
 
 ## Features
 

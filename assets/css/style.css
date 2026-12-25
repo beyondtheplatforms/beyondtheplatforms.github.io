@@ -106,6 +106,9 @@ h2 { font-size: clamp(32px, 4.4vw, 56px); font-weight: 700; }
 :root[data-theme="light"] .brand__logo--dark { display: block; }
 .nav__links { display: flex; align-items: center; gap: 6px; margin-left: auto; }
 .nav__links a { padding: 8px 14px; border-radius: 999px; color: var(--muted); font-size: 15px; font-weight: 500; transition: color .2s, background .2s; }
+.teaser__note { display: flex; align-items: center; gap: 8px; margin: 14px 0 0; color: var(--muted); font-size: 14px; }
+.teaser__lock { width: 15px; height: 15px; flex: none; }
+.nav__lock { display: inline-block; width: .9em; height: .9em; margin-left: 4px; vertical-align: -.05em; opacity: .7; }
 .nav__links a:hover, .nav__links a[aria-current="page"] { color: var(--text); background: rgba(var(--tint), .06); }
 .nav__links .nav__cta { color: var(--text); border: 1px solid var(--line2); margin-left: 4px; }
 .nav__links .nav__cta:hover { border-color: var(--violet); background: rgba(139, 92, 246, .12); }
