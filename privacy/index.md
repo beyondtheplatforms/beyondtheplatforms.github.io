@@ -6,7 +6,7 @@ subtitle: "What happens to your data when you visit this site. Short version: al
 prose: true
 description: "Privacy policy of beyondtheplatforms.com: no cookies, no analytics, no tracking."
 ---
-*Last updated: December 2026*
+*Last updated: December 25, 2026*
 
 ## Who is responsible
 
@@ -32,7 +32,9 @@ A few small values are saved **only in your browser** and never sent anywhere:
 
 - `btp-theme` (local storage): whether you chose the dark or the light theme;
 - `btp-intro-seen` (session storage): that you have already seen the intro animation in this visit;
-- on the portfolio page, `btp-lang` (local storage): the language you chose.
+- on the portfolio page, `btp-lang` (local storage): the language you chose;
+- on the portfolio page, only if you tick "Remember me": `staticrypt_passphrase` and `staticrypt_expiration`
+  (local storage), a scrambled form of the password and its expiry date, so you don't have to type it again for 30 days.
 
 They exist only to remember choices you made, and you can delete them at any time by clearing your browser data.
 

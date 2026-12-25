@@ -68,6 +68,7 @@ redirect_from:
         <p class="eyebrow">Portfolio</p>
         <h2>Eleven real projects, <em>from brief to adoption.</em></h2>
         <p class="lead">AI agents, apps, portals, automations and Power BI reports built for companies like IKEA, Dolce&amp;Gabbana Beauty and FLOS.</p>
+        <p class="teaser__note"><svg class="teaser__lock" viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg> Password protected: ask me for access.</p>
       </div>
       <span class="btn btn--primary">Open the portfolio <span aria-hidden="true">↗</span></span>
     </a>
