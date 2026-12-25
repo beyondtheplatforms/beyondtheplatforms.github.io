@@ -45,11 +45,6 @@ defaults:
     values:
       layout: "post"
       author: "Paolo Asnaghi"
-  # The portfolio is password protected: keep it out of the sitemap
-  - scope:
-      path: "portfolio"
-    values:
-      sitemap: false
 
 exclude:
   - README.md
