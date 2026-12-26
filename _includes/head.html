@@ -1,10 +1,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script>
-  // Apply the saved theme before the page paints (shared with /portfolio/)
+  // Apply the theme before the page paints (shared with /portfolio/):
+  // the visitor's saved choice, otherwise day or night in Milan (sunrise to sunset)
   (function () {
-    var t = "dark";
+    var t;
     try { var s = localStorage.getItem("btp-theme"); if (s === "light" || s === "dark") t = s; } catch (e) {}
+    if (!t) { try { t = (function(){var d=new Date(),y=d.getUTCFullYear(),s=Date.UTC(y,d.getUTCMonth(),d.getUTCDate()),n=(s-Date.UTC(y,0,0))/864e5,g=2*Math.PI/365*(n-1),eq=229.18*(7.5e-5+.001868*Math.cos(g)-.032077*Math.sin(g)-.014615*Math.cos(2*g)-.040849*Math.sin(2*g)),dc=.006918-.399912*Math.cos(g)+.070257*Math.sin(g)-.006758*Math.cos(2*g)+.000907*Math.sin(2*g)-.002697*Math.cos(3*g)+.00148*Math.sin(3*g),r=Math.PI/180,la=45.4642*r,lo=9.19,h=Math.acos(Math.cos(90.833*r)/(Math.cos(la)*Math.cos(dc))-Math.tan(la)*Math.tan(dc))/r,m=(d-s)/6e4;return m>=720-4*(lo+h)-eq&&m<720-4*(lo-h)-eq?"light":"dark"})(); } catch (e) { t = "dark"; } }
     document.documentElement.dataset.theme = t;
     document.documentElement.classList.add("js");
     // Intro animation on the home page: once per session, never with "reduce motion"
@@ -23,4 +25,6 @@
 <link rel="preload" href="{{ '/assets/fonts/manrope-latin-wght-normal.woff2' | relative_url }}" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="{{ '/assets/css/fonts.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+<link rel="stylesheet" href="{{ '/assets/css/eclipse.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 <script src="{{ '/assets/js/site.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+<script src="{{ '/assets/js/eclipse.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
