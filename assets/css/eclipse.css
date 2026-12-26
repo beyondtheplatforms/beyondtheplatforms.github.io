@@ -1,0 +1,90 @@
+/* Beyond The Platforms · "Eclipse" theme switch
+   Shared by the blog and /portfolio/. The button is a small horizon:
+   the sun sets and the moon rises (dark), or the other way round (light).
+   Selectors are doubled so they win over each page's own .themesw rules. */
+
+button.themesw.themesw {
+  position: relative;
+  width: 58px;
+  height: 34px;
+  padding: 0 !important;
+  border-radius: 999px;
+  border: 1px solid var(--line2);
+  overflow: hidden;
+  display: inline-block;
+  flex: none;
+  vertical-align: middle;
+  background: linear-gradient(180deg, #1d1546 0%, #0f0a24 100%);
+  transition: background .9s ease, border-color .2s, box-shadow .2s;
+  transform: none;
+}
+button.themesw.themesw:hover { transform: none; border-color: var(--violet); box-shadow: 0 0 0 3px rgba(139, 92, 246, .18); }
+:root[data-theme="light"] button.themesw.themesw { background: linear-gradient(180deg, #bfe3ff 0%, #fde7c4 100%); }
+
+/* the old sun/moon icons stay in the markup for safety, hidden */
+button.themesw.themesw > * { display: none !important; }
+
+/* ground line */
+button.themesw.themesw {
+  background-image:
+    linear-gradient(to top, rgba(0, 0, 0, .35) 0 8px, rgba(255, 255, 255, .18) 8px 9px, transparent 9px),
+    linear-gradient(180deg, #1d1546 0%, #0f0a24 100%);
+}
+:root[data-theme="light"] button.themesw.themesw {
+  background-image:
+    linear-gradient(to top, rgba(46, 16, 101, .16) 0 8px, rgba(46, 16, 101, .22) 8px 9px, transparent 9px),
+    linear-gradient(180deg, #bfe3ff 0%, #fde7c4 100%);
+}
+
+/* sun and moon turn around a point at the bottom centre of the button */
+button.themesw.themesw::before,
+button.themesw.themesw::after {
+  content: "";
+  position: absolute;
+  left: calc(50% - 7px);
+  top: 6px;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  transform-origin: 7px 27px;
+  transition: transform .9s cubic-bezier(.5, 0, .2, 1);
+}
+button.themesw.themesw::before { /* sun */
+  background: radial-gradient(circle, #fff6c9 0%, #ffb547 70%);
+  box-shadow: 0 0 10px #ffb547;
+  transform: rotate(180deg);
+}
+button.themesw.themesw::after { /* moon */
+  background: #ece9ff;
+  box-shadow: inset -4px -2px 0 #c9c2f5, 0 0 9px rgba(236, 233, 255, .55);
+  transform: rotate(0deg);
+}
+:root[data-theme="light"] button.themesw.themesw::before { transform: rotate(0deg); }
+:root[data-theme="light"] button.themesw.themesw::after { transform: rotate(-180deg); }
+
+/* sky layer behind the page content: stars at night, a short sunset when switching */
+.eclipse-sky { position: fixed; inset: 0; z-index: 0; pointer-events: none; }
+.eclipse-sky__stars {
+  position: absolute; inset: 0;
+  opacity: 1; transition: opacity 1.2s ease;
+  mask-image: linear-gradient(to bottom, #000 0%, transparent 75%);
+  -webkit-mask-image: linear-gradient(to bottom, #000 0%, transparent 75%);
+}
+:root[data-theme="light"] .eclipse-sky__stars { opacity: 0; }
+.eclipse-sky__stars i {
+  position: absolute; width: 2px; height: 2px; border-radius: 50%;
+  background: #fff; animation: eclipse-twinkle 3.2s ease-in-out infinite;
+}
+@keyframes eclipse-twinkle { 50% { opacity: .2; } }
+.eclipse-sky__dusk {
+  position: absolute; inset: 0; opacity: 0;
+  background: linear-gradient(180deg, #2a1b5e 0%, #7b3fa0 40%, #f0766b 75%, #ffb46a 100%);
+}
+.eclipse-sky__dusk.is-on { animation: eclipse-dusk 1.2s ease; }
+@keyframes eclipse-dusk { 0% { opacity: 0; } 40% { opacity: .55; } 100% { opacity: 0; } }
+
+@media (prefers-reduced-motion: reduce) {
+  button.themesw.themesw, button.themesw.themesw::before, button.themesw.themesw::after,
+  .eclipse-sky__stars { transition: none; }
+  .eclipse-sky__stars i, .eclipse-sky__dusk.is-on { animation: none; }
+}
